@@ -41,3 +41,9 @@ The model settings were developed on catalyst-grouped folds of this same source,
 
 - Konstantin V. Vasechkin, Ilia D. Nikitin and Maxim V. Fedorov, *A curated comprehensive dataset of asymmetric organocatalytic Mannich reaction*, **Scientific Data** (2026). The ChemAgents data are CC BY 4.0. This study filters and standardizes the pinned release, then derives predictions, figures and matched comparisons from it. Individual source-paper DOIs are preserved in the output tables. [Paper](https://doi.org/10.1038/s41597-026-08287-9) · [Data repository](https://github.com/chemagents/Mannich-dataset/tree/9cbd97285d945c3131d460f7f1ad33b9e0be76ef) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - David Rogers and Mathew Hahn, *Extended-Connectivity Fingerprints*, **Journal of Chemical Information and Modeling** (2010). [Fingerprint paper](https://doi.org/10.1021/ci100050t) · [RDKit](https://www.rdkit.org/)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The ChemAgents reaction records retain their CC BY 4.0 license. The output tables preserve the source-paper citations.
