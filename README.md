@@ -1,6 +1,6 @@
 # Mannich reaction selectivity across catalysts
 
-How well can a model estimate enantioselectivity when it encounters a catalyst it has never seen? This study uses published Mannich reaction measurements to compare three ways of holding out data. It also checks whether predictions preserve the direction of a selectivity change when two catalysts were tested under the same recorded conditions.
+In a random split of these published Mannich reactions, the same catalyst parent often appears in both training and test data. I tried holding out entire catalyst parents, then entire papers. For catalysts tested under the same recorded conditions, I also checked whether the model could predict which substitution increased enantioselectivity.
 
 ![Prediction error across split types and predicted versus measured selectivity changes for catalyst substitutions](docs/selectivity-transfer.png)
 
